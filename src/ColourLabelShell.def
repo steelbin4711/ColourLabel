@@ -1,0 +1,4 @@
+LIBRARY ColourLabelShell
+EXPORTS
+    DllGetClassObject PRIVATE
+    DllCanUnloadNow   PRIVATE
